@@ -1,0 +1,155 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #80ed99; /* hijau mint */
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+header .logo h1 {
+  font-size: 20px;
+  color: white;
+}
+
+/* Menu */
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+header nav a {
+  background: white;
+  color: #80ed99;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  background: #9b5de5; /* ungu pastel */
+  color: white;
+}
+
+/* Section umum */
+section {
+  padding: 100px 50px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #9b5de5;
+}
+
+/* About */
+#about {
+  background: #fff;
+}
+
+/* Skills */
+#skills {
+  background: #f7f7f7;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.skill-card i {
+  font-size: 40px;
+  color: #9b5de5;
+  margin-bottom: 10px;
+}
+
+.skill-card:hover {
+  background: #9b5de5;
+  color: white;
+}
+
+.skill-card:hover i {
+  color: white;
+}
+
+/* Projects */
+#projects {
+  background: #fff;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: #f7f7f7;
+  padding: 40px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  background: #80ed99;
+  color: white;
+}
+
+/* Contact */
+#contact {
+  background: #f7f7f7;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #80ed99;
+  color: white;
+  margin-top: 30px;
+}
